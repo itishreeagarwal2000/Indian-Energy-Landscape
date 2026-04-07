@@ -1,0 +1,11 @@
+*** INFORMATION ON HOW TO GO THROUGH THIS FOLDER ***
+
+
+The folder contains a few xlsx files which contains the data, an executive summary report and the executable tableau file. The tableau files contains individual worksheets (S1.1 to S5.1) which have been used for creating the required dashboards (D-Fossil Fuels, D-Renewable Energy, D-Temp Timeline) which have in turn been used to create the storybook.
+
+-- Global storyboard
+-- India - Coal storyboard
+-- India - RE storyboard
+-- Capacity Timelines
+-- Investments
+-- CCUS
